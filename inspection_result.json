@@ -1,0 +1,8 @@
+{
+    "filename": "test_image.jpg",
+    "status": "no_defect",
+    "confidence": 0.0,
+    "defect_type": "unknown",
+    "recommendation": "Inspection failed. Please review manually.",
+    "processing_time_ms": 644.57
+}

@@ -1,0 +1,8 @@
+{
+    "filename": "image.jpg",
+    "status": "defect_detected",
+    "confidence": 0.8,
+    "defect_type": "cracks",
+    "recommendation": "Inspect and repair the cracks to prevent further damage.",
+    "processing_time_ms": 7720.63
+}
